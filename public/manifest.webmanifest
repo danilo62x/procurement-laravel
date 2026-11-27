@@ -1,0 +1,14 @@
+{
+  "name": "Suprir — Compras & Suprimentos",
+  "short_name": "Suprir",
+  "description": "Compras corporativas: requisição, cotação com fornecedores, mapa comparativo, pedido e recebimento, com aprovação por alçada.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#465fff",
+  "icons": [
+    { "src": "/pwa-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/pwa-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
